@@ -1,0 +1,448 @@
+# MEIGA — traducións: Español (idioma por defecto)
+# Formato: texto orixinal (galego) ==> tradución. Xerado; edítese con coidado.
+
+A sesión pechouse tras {0} minutos sen actividade. ==> La sesión se cerró tras {0} minutos sin actividad.
+Benvida/o a {0} ==> Bienvenido/a a {0}
+Idioma do programa: ==> Idioma del programa:
+Aceptar ==> Aceptar
+Idioma ==> Idioma
+{0} — Iniciar sesión ==> {0} — Iniciar sesión
+Cambiar contrasinal ==> Cambiar contraseña
+Ola, {0}. Debe escoller un contrasinal novo antes de continuar. ==> Hola, {0}. Debe elegir una contraseña nueva antes de continuar.
+Contrasinal cambiado. ==> Contraseña cambiada.
+Empréstimos ==> Préstamos
+Catálogo ==> Catálogo
+Lectores ==> Lectores
+Consulta ==> Consulta
+Listaxes ==> Listados
+Utilidades ==> Utilidades
+Usuarios ==> Usuarios
+Sesión: {0} ({1}) ==> Sesión: {0} ({1})
+Base de datos: {0} ==> Base de datos: {0}
+Arquivo ==> Archivo
+Saír ==> Salir
+Sesión ==> Sesión
+Cambiar contrasinal… ==> Cambiar contraseña…
+Pechar sesión ==> Cerrar sesión
+Axuda ==> Ayuda
+Atallos de teclado ==> Atajos de teclado
+Empréstimos e devolucións ==> Préstamos y devoluciones
+Utilidades (administración) ==> Utilidades (administración)
+Usuarios (administración) ==> Usuarios (administración)
+Nos campos de lector e rexistro pódese premer Intro (compatible con lectores de código de barras). ==> En los campos de lector y registro se puede pulsar Intro (compatible con lectores de código de barras).
+Dobre clic nunha fila para editala. ==> Doble clic en una fila para editarla.
+A sesión do persoal péchase soa tras {0} minutos sen actividade. ==> La sesión del personal se cierra sola tras {0} minutos sin actividad.
+Acerca de {0} ==> Acerca de {0}
+Acerca de ==> Acerca de
+MEIGA é un proxecto de informatización e creación de redes de bibliotecas. ==> MEIGA es un proyecto de informatización y creación de redes de bibliotecas.
+Coa tecnoloxía de: {0} ==> Con la tecnología de: {0}
+Idioma: {0} ==> Idioma: {0}
+Directorio da base de datos: ==> Directorio de la base de datos:
+O contrasinal debe ter polo menos {0} caracteres. ==> La contraseña debe tener al menos {0} caracteres.
+O contrasinal debe conter letras e números. ==> La contraseña debe contener letras y números.
+Non ten permiso para esta operación. ==> No tiene permiso para esta operación.
+Esta operación só está dispoñible para administración. ==> Esta operación solo está disponible para administración.
+Biblioteca escolar ==> Biblioteca escolar
+Biblioteca ==> Biblioteca
+Xestión da biblioteca escolar ==> Gestión de la biblioteca escolar
+Xestión de bibliotecas ==> Gestión de bibliotecas
+Non existe ningún lector co número {0} ==> No existe ningún lector con el número {0}
+Non existe ningún exemplar co rexistro {0} ==> No existe ningún ejemplar con el registro {0}
+O lector {0} está de baixa. ==> El lector {0} está de baja.
+O exemplar {0} está de baixa. ==> El ejemplar {0} está de baja.
+O exemplar {0} xa está prestado. ==> El ejemplar {0} ya está prestado.
+{0} xa ten {1} empréstimo(s) (máximo {2}). ==> {0} ya tiene {1} préstamo(s) (máximo {2}).
+{0} ten {1} empréstimo(s) fóra de prazo. ==> {0} tiene {1} préstamo(s) fuera de plazo.
+O exemplar {0} non consta como prestado. ==> El ejemplar {0} no consta como prestado.
+Ese empréstimo xa está devolto. ==> Ese préstamo ya está devuelto.
+Acadouse o máximo de renovacións ({0}). ==> Se ha alcanzado el máximo de renovaciones ({0}).
+Empréstimo non atopado ==> Préstamo no encontrado
+O título é obrigatorio. ==> El título es obligatorio.
+O ano de publicación non é válido. ==> El año de publicación no es válido.
+O número de rexistro é obrigatorio. ==> El número de registro es obligatorio.
+Non se pode dar de baixa un exemplar prestado. Rexistre antes a devolución. ==> No se puede dar de baja un ejemplar prestado. Registre antes la devolución.
+Calquera campo ==> Cualquier campo
+Título ==> Título
+Autor ==> Autor
+Materia ==> Materia
+Editorial ==> Editorial
+Contén as palabras ==> Contiene las palabras
+Comeza por (lista alfabética) ==> Empieza por (lista alfabética)
+Frase exacta ==> Frase exacta
+O número de lector é obrigatorio. ==> El número de lector es obligatorio.
+O nome é obrigatorio. ==> El nombre es obligatorio.
+Non se pode dar de baixa un lector con empréstimos pendentes. ==> No se puede dar de baja a un lector con préstamos pendientes.
+Este lector ten empréstimos pendentes de devolver. ==> Este lector tiene préstamos pendientes de devolver.
+Empréstimos en curso ==> Préstamos en curso
+Empréstimos fóra de prazo ==> Préstamos fuera de plazo
+Obras máis prestadas ==> Obras más prestadas
+Lectores con máis empréstimos ==> Lectores con más préstamos
+Empréstimos por curso ==> Préstamos por curso
+Fondos por materia (CDU) ==> Fondos por materia (CDU)
+Resumo xeral ==> Resumen general
+Nº lector ==> Nº lector
+Lector ==> Lector
+Curso ==> Curso
+Rexistro ==> Registro
+Prestado ==> Prestado
+Devolver antes de ==> Devolver antes de
+Data prevista ==> Fecha prevista
+Días de atraso ==> Días de retraso
+Lectores distintos ==> Lectores distintos
+(sen curso) ==> (sin curso)
+Clase CDU ==> Clase CDU
+(sen CDU) ==> (sin CDU)
+Títulos ==> Títulos
+Exemplares ==> Ejemplares
+Obras xerais ==> Obras generales
+Filosofía. Psicoloxía ==> Filosofía. Psicología
+Relixión ==> Religión
+Ciencias sociais ==> Ciencias sociales
+Ciencias puras ==> Ciencias puras
+Ciencias aplicadas ==> Ciencias aplicadas
+Arte. Deportes ==> Arte. Deportes
+Lingua. Literatura ==> Lengua. Literatura
+Xeografía. Historia ==> Geografía. Historia
+Indicador ==> Indicador
+Valor ==> Valor
+Títulos no catálogo ==> Títulos en el catálogo
+Exemplares activos ==> Ejemplares activos
+Exemplares de baixa ==> Ejemplares de baja
+Lectores activos ==> Lectores activos
+Empréstimos no período ==> Préstamos en el periodo
+Lectores distintos no período ==> Lectores distintos en el periodo
+Xa existe o usuario «{0}». ==> Ya existe el usuario «{0}».
+Usuario non atopado ==> Usuario no encontrado
+Debe quedar polo menos un administrador activo. ==> Debe quedar al menos un administrador activo.
+O contrasinal actual non é correcto. ==> La contraseña actual no es correcta.
+O novo contrasinal debe ser distinto do actual. ==> La nueva contraseña debe ser distinta de la actual.
+Non pode eliminar o seu propio usuario. ==> No puede eliminar su propio usuario.
+O nome de usuario debe ter entre 3 e 32 caracteres (letras sen acentos, números, punto, guión ou guión baixo). ==> El nombre de usuario debe tener entre 3 y 32 caracteres (letras sin acentos, números, punto, guion o guion bajo).
+Non se puido abrir a base de datos: {0} ==> No se pudo abrir la base de datos: {0}
+Erro facendo a copia de seguridade ==> Error al hacer la copia de seguridad
+O ficheiro non é unha copia válida de Meiga ==> El archivo no es una copia válida de Meiga
+Erro consultando a base de datos: {0} ==> Error al consultar la base de datos: {0}
+Xa existe un exemplar con ese número de rexistro. ==> Ya existe un ejemplar con ese número de registro.
+Xa existe un lector con ese número. ==> Ya existe un lector con ese número.
+Ese exemplar xa está prestado. ==> Ese ejemplar ya está prestado.
+Non se pode eliminar: hai empréstimos rexistrados que dependen deste rexistro. ==> No se puede eliminar: hay préstamos registrados que dependen de este registro.
+Erro na base de datos: {0} ==> Error en la base de datos: {0}
+Gardar ==> Guardar
+Eliminar o exemplar {0}? ==> ¿Eliminar el ejemplar {0}?
+{0} rexistros lidos. ==> {0} registros leídos.
+{0} obras novas no catálogo. ==> {0} obras nuevas en el catálogo.
+{0} obras xa existían (non se duplicaron). ==> {0} obras ya existían (no se duplicaron).
+{0} exemplares engadidos. ==> {0} ejemplares añadidos.
+{0} exemplares con número de rexistro xerado automaticamente. ==> {0} ejemplares con número de registro generado automáticamente.
+{0} exemplares omitidos porque o seu número de rexistro xa existía. ==> {0} ejemplares omitidos porque su número de registro ya existía.
+{0} erros: ==> {0} errores:
+O ficheiro está baleiro. ==> El archivo está vacío.
+O CSV debe ter unha columna «Título». Columnas atopadas: {0} ==> El CSV debe tener una columna «Título». Columnas encontradas: {0}
+Liña {0}: sen título ==> Línea {0}: sin título
+Liña {0}: número de exemplares non válido («{1}») ==> Línea {0}: número de ejemplares no válido («{1}»)
+Liña {0} ==> Línea {0}
+Signatura ==> Signatura
+Localización ==> Ubicación
+Estado ==> Estado
+Lugar ==> Lugar
+Ano ==> Año
+ISBN ==> ISBN
+CDU ==> CDU
+Materias ==> Materias
+Tipo ==> Tipo
+Notas ==> Notas
+O ficheiro non é un MARCXML válido: {0} ==> El archivo no es un MARCXML válido: {0}
+Non se atopou ningún rexistro <record> no ficheiro. ==> No se encontró ningún registro <record> en el archivo.
+De baixa ==> De baja
+Dispoñible ==> Disponible
+Libro ==> Libro
+Revista ==> Revista
+Audiovisual ==> Audiovisual
+Material sonoro ==> Material sonoro
+Recurso electrónico ==> Recurso electrónico
+Mapa ==> Mapa
+Outro ==> Otro
+Alumnado ==> Alumnado
+Profesorado ==> Profesorado
+Persoal non docente ==> Personal no docente
+Familia ==> Familia
+Adulto ==> Adulto
+Infantil ==> Infantil
+Xuvenil ==> Juvenil
+Persoal ==> Personal
+Institución ==> Institución
+Consulta pública ==> Consulta pública
+Administración ==> Administración
+Acceso total: configuración, copias de seguridade e usuarios ==> Acceso total: configuración, copias de seguridad y usuarios
+Empréstimos, catálogo, lectores, consulta e listaxes ==> Préstamos, catálogo, lectores, consulta y listados
+Só consulta do catálogo ==> Solo consulta del catálogo
+CSV – Excel / LibreOffice (*.csv) ==> CSV – Excel / LibreOffice (*.csv)
+MARCXML – MARC21, compatible con Koha (*.xml) ==> MARCXML – MARC21, compatible con Koha (*.xml)
+Exportar catálogo ==> Exportar catálogo
+{0} rexistros bibliográficos exportados en MARCXML a:\n{1} ==> {0} registros bibliográficos exportados en MARCXML a:\n{1}
+{0} filas (unha por exemplar) exportadas a:\n{1} ==> {0} filas (una por ejemplar) exportadas a:\n{1}
+Non se puido gardar: {0} ==> No se pudo guardar: {0}
+Importar catálogo ==> Importar catálogo
+CSV ou MARCXML ==> CSV o MARCXML
+Importar «{0}» ({1})?\n\n• As obras que xa existen (mesmo ISBN, ou mesmo título e autor) non se duplican:\n   só se lles engaden os exemplares novos.\n• Os exemplares cun número de rexistro que xa existe omítense.\n• Se falta o número de rexistro, xérase automaticamente.\n• A importación faise enteira ou non se fai: se hai un erro grave non se garda nada.\n\nRecoméndase facer antes unha copia de seguridade (Utilidades). ==> ¿Importar «{0}» ({1})?\n\n• Las obras que ya existen (mismo ISBN, o mismo título y autor) no se duplican:\n   solo se les añaden los ejemplares nuevos.\n• Los ejemplares con un número de registro que ya existe se omiten.\n• Si falta el número de registro, se genera automáticamente.\n• La importación se hace entera o no se hace: si hay un error grave no se guarda nada.\n\nSe recomienda hacer antes una copia de seguridad (Utilidades).
+Non se puido ler o ficheiro: {0} ==> No se pudo leer el archivo: {0}
+Importación rematada ==> Importación terminada
+Filtrar o catálogo (título, autor, materia, ISBN, CDU...) ==> Filtrar el catálogo (título, autor, materia, ISBN, CDU...)
+Exempl. ==> Ejempl.
+Disp. ==> Disp.
+Non hai rexistros. Prema «Novo rexistro» para catalogar unha obra. ==> No hay registros. Pulse «Nuevo registro» para catalogar una obra.
+Seleccione un rexistro para ver os seus exemplares. ==> Seleccione un registro para ver sus ejemplares.
+Novo rexistro ==> Nuevo registro
+Editar ==> Editar
+Eliminar ==> Eliminar
+Engadir exemplar ==> Añadir ejemplar
+Editar exemplar ==> Editar ejemplar
+Baixa / Alta ==> Baja / Alta
+Eliminar exemplar ==> Eliminar ejemplar
+Importar / Exportar ==> Importar / Exportar
+Importar catálogo… ==> Importar catálogo…
+Exportar catálogo… ==> Exportar catálogo…
+Imprimir ==> Imprimir
+Fichas das obras seleccionadas… ==> Fichas de las obras seleccionadas…
+Fichas de todas as obras da lista… ==> Fichas de todas las obras de la lista…
+Listaxe do catálogo… ==> Listado del catálogo…
+Etiquetas dos exemplares seleccionados… ==> Etiquetas de los ejemplares seleccionados…
+Etiquetas dos exemplares das obras seleccionadas… ==> Etiquetas de los ejemplares de las obras seleccionadas…
+Etiquetas de todos os exemplares da lista… ==> Etiquetas de todos los ejemplares de la lista…
+{0} rexistros · {1} exemplares ==> {0} registros · {1} ejemplares
+Seleccione polo menos unha obra. ==> Seleccione al menos una obra.
+Fichas do catálogo ==> Fichas del catálogo
+Filtro: «{0}» ==> Filtro: «{0}»
+Exemplares de «{0}» ==> Ejemplares de «{0}»
+Eliminar «{0}» e os seus {1} exemplares?\n\nSe algún exemplar ten empréstimos rexistrados non se poderá eliminar; nese caso dea os exemplares de baixa. ==> ¿Eliminar «{0}» y sus {1} ejemplares?\n\nSi algún ejemplar tiene préstamos registrados no se podrá eliminar; en ese caso dé los ejemplares de baja.
+Contrasinal actual ==> Contraseña actual
+Novo contrasinal ==> Nueva contraseña
+Repita o novo ==> Repita la nueva
+Mínimo {0} caracteres, con letras e números. ==> Mínimo {0} caracteres, con letras y números.
+Os contrasinais novos non coinciden. ==> Las contraseñas nuevas no coinciden.
+Só fóra de prazo ==> Solo fuera de plazo
+Nº de lector ==> Nº de lector
+Nº de rexistro ==> Nº de registro
+Buscar… ==> Buscar…
+Prestar ==> Prestar
+Lector: ==> Lector:
+Exemplar: ==> Ejemplar:
+Empréstimo ==> Préstamo
+Devolver ==> Devolver
+Devolución ==> Devolución
+Filtrar por lector, curso, título ou rexistro ==> Filtrar por lector, curso, título o registro
+Atraso (días) ==> Retraso (días)
+Renov. ==> Renov.
+Non hai empréstimos en curso. ==> No hay préstamos en curso.
+Renovar ==> Renovar
+Devolver seleccionado ==> Devolver seleccionado
+Listaxe de empréstimos… ==> Listado de préstamos…
+Avisos de atraso (un por lector)… ==> Avisos de retraso (uno por lector)…
+Filtrar por lector, título ou rexistro ==> Filtrar por lector, título o registro
+{0} empréstimos{1} ==> {0} préstamos{1}
+ · {0} fóra de prazo ==>  · {0} fuera de plazo
+Lector non atopado ==> Lector no encontrado
+{0}{1} · {2}/{3} empréstimos{4}{5} ==> {0}{1} · {2}/{3} préstamos{4}{5}
+ · ⚠ {0} fóra de prazo ==>  · ⚠ {0} fuera de plazo
+ · DE BAIXA ==>  · DE BAJA
+Exemplar non atopado ==> Ejemplar no encontrado
+Indique o número de lector e o rexistro do exemplar. ==> Indique el número de lector y el registro del ejemplar.
+{0}\n\nQuere prestar igualmente? ==> {0}\n\n¿Quiere prestarlo igualmente?
+✔ Prestado «{0}» a {1}. Devolver antes do {2}. ==> ✔ Prestado «{0}» a {1}. Devolver antes del {2}.
+ (con {0} días de atraso) ==>  (con {0} días de retraso)
+✔ Devolto «{0}» por {1}{2}. ==> ✔ Devuelto «{0}» por {1}{2}.
+Non hai empréstimos fóra de prazo. ==> No hay préstamos fuera de plazo.
+Nº {0} ==> Nº {0}
+Ten os seguintes exemplares fóra de prazo. Por favor, devólvaos canto antes. ==> Tiene los siguientes ejemplares fuera de plazo. Por favor, devuélvalos cuanto antes.
+debía devolverse o {0} ({1} días de atraso) ==> debía devolverse el {0} ({1} días de retraso)
+Avisos de atraso ==> Avisos de retraso
+✔ Renovado «{0}» ata o {1}. ==> ✔ Renovado «{0}» hasta el {1}.
+Novo exemplar ==> Nuevo ejemplar
+Nº de rexistro * ==> Nº de registro *
+Novo rexistro bibliográfico ==> Nuevo registro bibliográfico
+Editar rexistro bibliográfico ==> Editar registro bibliográfico
+Catalogación dunha nova obra ==> Catalogación de una obra nueva
+Título * ==> Título *
+Apelidos, Nome ==> Apellidos, Nombre
+Lugar de edición ==> Lugar de edición
+p. ex. 821.134.4-3 ==> p. ej. 821.134.4-3
+separadas por comas ==> separadas por comas
+Tipo de documento ==> Tipo de documento
+Exemplares a crear ==> Ejemplares a crear
+Xérase a partir da CDU, autor e título ==> Se genera a partir de la CDU, el autor y el título
+Suxestión: {0} ==> Sugerencia: {0}
+O ano debe ser un número (p. ex. 2019). ==> El año debe ser un número (p. ej. 2019).
+Novo lector ==> Nuevo lector
+Editar lector ==> Editar lector
+Alta de lector ==> Alta de lector
+Nº de lector * ==> Nº de lector *
+Nome * ==> Nombre *
+Apelidos ==> Apellidos
+Grupo ==> Grupo
+Correo electrónico ==> Correo electrónico
+Teléfono ==> Teléfono
+Lector de baixa ==> Lector de baja
+Ver baixas ==> Ver bajas
+Historial de empréstimos ==> Historial de préstamos
+Buscar por nome, apelidos, número ou curso ==> Buscar por nombre, apellidos, número o curso
+Nº ==> Nº
+Nome ==> Nombre
+Correo ==> Correo
+Empr. activos ==> Prést. activos
+Baixa ==> Baja
+Si ==> Sí
+Non hai lectores. Prema «Novo lector» ou importe un CSV. ==> No hay lectores. Pulse «Nuevo lector» o importe un CSV.
+Devolto ==> Devuelto
+Importar CSV… ==> Importar CSV…
+Cambiar curso… ==> Cambiar curso…
+Carnés… ==> Carnés…
+Carnés dos lectores seleccionados (ou de todos os da lista se non hai ningún seleccionado) ==> Carnés de los lectores seleccionados (o de todos los de la lista si no hay ninguno seleccionado)
+Carnés dos lectores seleccionados… ==> Carnés de los lectores seleccionados…
+Carnés de todos os lectores da lista… ==> Carnés de todos los lectores de la lista…
+Listaxe de lectores… ==> Listado de lectores…
+Historial do lector seleccionado… ==> Historial del lector seleccionado…
+Buscar por nome, apelidos ou número ==> Buscar por nombre, apellidos o número
+{0} lectores ==> {0} lectores
+Apelidos e nome ==> Apellidos y nombre
+Seleccione un lector. ==> Seleccione un lector.
+Pendente ==> Pendiente
+Historial de empréstimos de {0} ==> Historial de préstamos de {0}
+Eliminar o lector {0}?\n\nSe ten historial de empréstimos non se poderá eliminar; nese caso márqueo como baixa. ==> ¿Eliminar el lector {0}?\n\nSi tiene historial de préstamos no se podrá eliminar; en ese caso márquelo como baja.
+Cambiar curso ==> Cambiar curso
+Cambia o curso de todos os lectores dun curso a outro.\nCursos existentes: {0} ==> Cambia el curso de todos los lectores de un curso a otro.\nCursos existentes: {0}
+Curso actual: ==> Curso actual:
+Novo curso para os lectores de «{0}» ==> Nuevo curso para los lectores de «{0}»
+Novo curso: ==> Nuevo curso:
+{0} lectores actualizados. ==> {0} lectores actualizados.
+Importar lectores desde CSV ==> Importar lectores desde CSV
+O ficheiro está baleiro ou só ten cabeceira. ==> El archivo está vacío o solo tiene cabecera.
+O CSV debe ter polo menos unha columna «nome». Columnas atopadas: {0} ==> El CSV debe tener al menos una columna «nombre». Columnas encontradas: {0}
+Liña {0}: {1} ==> Línea {0}: {1}
+{0} lectores importados.{1} ==> {0} lectores importados.{1}
+\n{0} filas con erros:{1} ==> \n{0} filas con errores:{1}
+Exportar CSV… ==> Exportar CSV…
+Sen datos ==> Sin datos
+Imprimir… ==> Imprimir…
+Listaxe: ==> Listado:
+Desde: ==> Desde:
+Ata: ==> Hasta:
+  (As datas aplícanse aos informes de actividade.) ==>   (Las fechas se aplican a los informes de actividad.)
+{0} filas ==> {0} filas
+Período: {0} – {1} ==> Periodo: {0} – {1}
+Exportar listaxe ==> Exportar listado
+Listaxe exportada a:\n{0} ==> Listado exportado a:\n{0}
+Iniciar sesión ==> Iniciar sesión
+Usuario ==> Usuario
+Contrasinal ==> Contraseña
+Entrar ==> Entrar
+Usuario ou contrasinal incorrectos. ==> Usuario o contraseña incorrectos.
+Consulta pública do catálogo (sen contrasinal) ==> Consulta pública del catálogo (sin contraseña)
+Demasiados intentos fallidos. Agarde {0} s. ==> Demasiados intentos fallidos. Espere {0} s.
+Antes de comezar, cree a conta de administración. Con ela poderá crear despois as contas do resto do persoal. ==> Antes de empezar, cree la cuenta de administración. Con ella podrá crear después las cuentas del resto del personal.
+p. ex. Biblioteca do IES Rosalía de Castro ==> p. ej. Biblioteca del IES Rosalía de Castro
+Escolar (dentro dun centro educativo) ==> Escolar (dentro de un centro educativo)
+Pública ou doutro tipo ==> Pública o de otro tipo
+O módulo escolar engade curso e grupo aos lectores, os tipos «Alumnado / Profesorado», o cambio de curso e a listaxe por curso. Pódese cambiar despois en Utilidades. ==> El módulo escolar añade curso y grupo a los lectores, los tipos «Alumnado / Profesorado», el cambio de curso y el listado por curso. Se puede cambiar después en Utilidades.
+p. ex. Biblioteca Municipal de Lalín ==> p. ej. Biblioteca Municipal de Lalín
+p. ex. Marta Varela ==> p. ej. Marta Varela
+Mínimo {0} caracteres, con letras e números ==> Mínimo {0} caracteres, con letras y números
+Tipo de biblioteca ==> Tipo de biblioteca
+Nome da biblioteca ==> Nombre de la biblioteca
+O seu nome ==> Su nombre
+Repita o contrasinal ==> Repita la contraseña
+Crear e entrar ==> Crear y entrar
+Os contrasinais non coinciden. ==> Las contraseñas no coinciden.
+Termos de busca ==> Términos de búsqueda
+Buscar ==> Buscar
+Limpar ==> Limpiar
+Dispoñibles ==> Disponibles
+{0} de {1} ==> {0} de {1}
+Introduza un termo e prema Buscar. ==> Introduzca un término y pulse Buscar.
+Ficha da obra seleccionada… ==> Ficha de la obra seleccionada…
+Fichas de todos os resultados… ==> Fichas de todos los resultados…
+Listaxe de resultados… ==> Listado de resultados…
+Buscar en ==> Buscar en
+{0} resultados ==> {0} resultados
+Non hai resultados para imprimir. ==> No hay resultados para imprimir.
+Resultados da busca ==> Resultados de la búsqueda
+Busca: «{0}» en {1} ==> Búsqueda: «{0}» en {1}
+Empr. ==> Prést.
+Seleccionar lector ==> Seleccionar lector
+Seleccionar exemplar dispoñible ==> Seleccionar ejemplar disponible
+Buscar por título, autor ou rexistro ==> Buscar por título, autor o registro
+Seleccionar ==> Seleccionar
+Aviso ==> Aviso
+Información ==> Información
+Produciuse un erro inesperado ==> Se produjo un error inesperado
+Erro ==> Error
+Non ==> No
+Confirmar ==> Confirmar
+Cancelar ==> Cancelar
+Pechar ==> Cerrar
+Rol ==> Rol
+Permisos ==> Permisos
+Activo ==> Activo
+Último acceso ==> Último acceso
+Novo usuario ==> Nuevo usuario
+Restablecer contrasinal ==> Restablecer contraseña
+As contas de «Consulta» só poden buscar no catálogo. Para un posto de consulta do alumnado tamén se pode usar a «Consulta pública» da pantalla de inicio, que non precisa contrasinal. ==> Las cuentas de «Consulta» solo pueden buscar en el catálogo. Para un puesto de consulta del alumnado también se puede usar la «Consulta pública» de la pantalla de inicio, que no necesita contraseña.
+Usuarios do programa ==> Usuarios del programa
+Nova conta de persoal ==> Nueva cuenta de personal
+Usuario * ==> Usuario *
+p. ex. mvarela ==> p. ej. mvarela
+Contrasinal inicial * ==> Contraseña inicial *
+Debe cambiar o contrasinal ao entrar ==> Debe cambiar la contraseña al entrar
+Crear ==> Crear
+Editar usuario ==> Editar usuario
+Conta activa ==> Cuenta activa
+Non pode cambiar o rol nin desactivar a súa propia conta. ==> No puede cambiar el rol ni desactivar su propia cuenta.
+Novo contrasinal para {0}.\nTerá que cambialo a próxima vez que entre. ==> Nueva contraseña para {0}.\nTendrá que cambiarla la próxima vez que entre.
+Contrasinal restablecido. ==> Contraseña restablecida.
+Eliminar a conta «{0}»?\n\nOs empréstimos que rexistrou consérvanse. Se prefire, pode desactivala en «Editar». ==> ¿Eliminar la cuenta «{0}»?\n\nLos préstamos que registró se conservan. Si lo prefiere, puede desactivarla en «Editar».
+Módulo escolar (biblioteca dun centro educativo) ==> Módulo escolar (biblioteca de un centro educativo)
+Días de empréstimo ==> Días de préstamo
+Máx. empréstimos por lector ==> Máx. préstamos por lector
+Máx. renovacións ==> Máx. renovaciones
+Activado: lectores con curso e grupo, tipos «Alumnado / Profesorado», cambio de curso e listaxe por curso.\nDesactivado: biblioteca pública ou doutro tipo. Os datos de curso e grupo xa gardados non se borran. ==> Activado: lectores con curso y grupo, tipos «Alumnado / Profesorado», cambio de curso y listado por curso.\nDesactivado: biblioteca pública o de otro tipo. Los datos de curso y grupo ya guardados no se borran.
+Gardar configuración ==> Guardar configuración
+Configuración ==> Configuración
+Facer copia de seguridade… ==> Hacer copia de seguridad…
+Restaurar copia… ==> Restaurar copia…
+Base de datos en uso: ==> Base de datos en uso:
+Recoméndase facer unha copia periódica nun pendrive ou unidade de rede. ==> Se recomienda hacer una copia periódica en un pendrive o unidad de red.
+Copias de seguridade ==> Copias de seguridad
+Formatos: CSV (Excel/LibreOffice, unha fila por exemplar) e MARCXML (MARC21, para intercambiar con outros programas de biblioteca como Koha). ==> Formatos: CSV (Excel/LibreOffice, una fila por ejemplar) y MARCXML (MARC21, para intercambiar con otros programas de biblioteca como Koha).
+Importación e exportación do catálogo ==> Importación y exportación del catálogo
+Configuración gardada. ==> Configuración guardada.
+Gardar copia de seguridade ==> Guardar copia de seguridad
+Base de datos SQLite ==> Base de datos SQLite
+Copia gardada en:\n{0} ==> Copia guardada en:\n{0}
+Restaurar unha copia substituirá TODOS os datos actuais.\n(Gardarase unha copia dos datos actuais xunto á base de datos.)\n\nContinuar? ==> Restaurar una copia sustituirá TODOS los datos actuales.\n(Se guardará una copia de los datos actuales junto a la base de datos.)\n\n¿Continuar?
+Restaurar copia de seguridade ==> Restaurar copia de seguridad
+Copia restaurada correctamente. ==> Copia restaurada correctamente.
+Seleccione polo menos un lector. ==> Seleccione al menos un lector.
+Curso {0}/{1} ==> Curso {0}/{1}
+Válido ata o 31/12/{0} ==> Válido hasta el 31/12/{0}
+Carnés de lector ==> Carnés de lector
+{0} carnés ==> {0} carnés
+Texto de validez ==> Texto de validez
+Comezar na posición ==> Empezar en la posición
+Tamaño tarxeta de crédito (85,6 × 54 mm), 10 por folla A4. Imprima a escala real (100 %) e recorte polas liñas. ==> Tamaño tarjeta de crédito (85,6 × 54 mm), 10 por hoja A4. Imprima a escala real (100 %) y recorte por las líneas.
+Vista previa… ==> Vista previa…
+CARNÉ DE LECTOR ==> CARNÉ DE LECTOR
+Curso: {0} ==> Curso: {0}
+Non hai exemplares para imprimir. ==> No hay ejemplares para imprimir.
+Etiquetas de exemplares ==> Etiquetas de ejemplares
+{0} etiquetas ==> {0} etiquetas
+Etiquetas de 63,5 × 38,1 mm (3 × 7 por folla A4). Para aproveitar unha folla xa empezada, indique a primeira etiqueta libre (contando de esquerda a dereita). ==> Etiquetas de 63,5 × 38,1 mm (3 × 7 por hoja A4). Para aprovechar una hoja ya empezada, indique la primera etiqueta libre (contando de izquierda a derecha).
+Edición ==> Edición
+Vista previa: {0} ==> Vista previa: {0}
+Horizontal ==> Horizontal
+Vertical ==> Vertical
+Non hai nada que imprimir. ==> No hay nada que imprimir.
+{0} páxinas ==> {0} páginas
+Orientación: ==> Orientación:
+Non hai ningunha impresora dispoñible.\nInstale unha impresora (ou unha impresora PDF) no sistema. ==> No hay ninguna impresora disponible.\nInstale una impresora (o una impresora PDF) en el sistema.
+Non se puido imprimir: {0} ==> No se pudo imprimir: {0}
+Páxina {0} de {1} ==> Página {0} de {1}
+{0} rexistros ==> {0} registros

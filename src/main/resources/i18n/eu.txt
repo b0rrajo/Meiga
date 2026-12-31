@@ -1,0 +1,448 @@
+# MEIGA — traducións: Euskara — tradución automática: convén que a revise unha persoa nativa
+# Formato: texto orixinal (galego) ==> tradución. Xerado; edítese con coidado.
+
+A sesión pechouse tras {0} minutos sen actividade. ==> Saioa itxi egin da, {0} minutuz jarduerarik gabe egon ondoren.
+Benvida/o a {0} ==> Ongi etorri {0}-(e)ra
+Idioma do programa: ==> Programaren hizkuntza:
+Aceptar ==> Ados
+Idioma ==> Hizkuntza
+{0} — Iniciar sesión ==> {0} — Hasi saioa
+Cambiar contrasinal ==> Aldatu pasahitza
+Ola, {0}. Debe escoller un contrasinal novo antes de continuar. ==> Kaixo, {0}. Pasahitz berri bat aukeratu behar duzu jarraitu aurretik.
+Contrasinal cambiado. ==> Pasahitza aldatu da.
+Empréstimos ==> Maileguak
+Catálogo ==> Katalogoa
+Lectores ==> Irakurleak
+Consulta ==> Kontsulta
+Listaxes ==> Zerrendak
+Utilidades ==> Utilitateak
+Usuarios ==> Erabiltzaileak
+Sesión: {0} ({1}) ==> Saioa: {0} ({1})
+Base de datos: {0} ==> Datu-basea: {0}
+Arquivo ==> Fitxategia
+Saír ==> Irten
+Sesión ==> Saioa
+Cambiar contrasinal… ==> Aldatu pasahitza…
+Pechar sesión ==> Itxi saioa
+Axuda ==> Laguntza
+Atallos de teclado ==> Laster-teklak
+Empréstimos e devolucións ==> Maileguak eta itzulketak
+Utilidades (administración) ==> Utilitateak (administrazioa)
+Usuarios (administración) ==> Erabiltzaileak (administrazioa)
+Nos campos de lector e rexistro pódese premer Intro (compatible con lectores de código de barras). ==> Irakurle- eta erregistro-eremuetan Sartu tekla saka daiteke (barra-kode irakurgailuekin bateragarria).
+Dobre clic nunha fila para editala. ==> Klik bikoitza errenkada batean editatzeko.
+A sesión do persoal péchase soa tras {0} minutos sen actividade. ==> Langileen saioa bakarrik ixten da {0} minutuz jarduerarik gabe egon ondoren.
+Acerca de {0} ==> {0}-(r)i buruz
+Acerca de ==> Honi buruz
+MEIGA é un proxecto de informatización e creación de redes de bibliotecas. ==> MEIGA liburutegiak informatizatzeko eta liburutegi-sareak sortzeko proiektu bat da.
+Coa tecnoloxía de: {0} ==> Teknologia: {0}
+Idioma: {0} ==> Hizkuntza: {0}
+Directorio da base de datos: ==> Datu-basearen direktorioa:
+O contrasinal debe ter polo menos {0} caracteres. ==> Pasahitzak gutxienez {0} karaktere izan behar ditu.
+O contrasinal debe conter letras e números. ==> Pasahitzak letrak eta zenbakiak izan behar ditu.
+Non ten permiso para esta operación. ==> Ez duzu eragiketa hau egiteko baimenik.
+Esta operación só está dispoñible para administración. ==> Eragiketa hau administraziorako soilik dago erabilgarri.
+Biblioteca escolar ==> Eskola-liburutegia
+Biblioteca ==> Liburutegia
+Xestión da biblioteca escolar ==> Eskola-liburutegiaren kudeaketa
+Xestión de bibliotecas ==> Liburutegien kudeaketa
+Non existe ningún lector co número {0} ==> Ez dago {0} zenbakia duen irakurlerik
+Non existe ningún exemplar co rexistro {0} ==> Ez dago {0} erregistroa duen alerik
+O lector {0} está de baixa. ==> {0} irakurlea baja emanda dago.
+O exemplar {0} está de baixa. ==> {0} alea baja emanda dago.
+O exemplar {0} xa está prestado. ==> {0} alea maileguan dago jada.
+{0} xa ten {1} empréstimo(s) (máximo {2}). ==> {0}(e)k {1} mailegu ditu jada (gehienez {2}).
+{0} ten {1} empréstimo(s) fóra de prazo. ==> {0}(e)k {1} mailegu ditu epez kanpo.
+O exemplar {0} non consta como prestado. ==> {0} alea ez dago maileguan.
+Ese empréstimo xa está devolto. ==> Mailegu hori itzulita dago jada.
+Acadouse o máximo de renovacións ({0}). ==> Berritze kopuru maximora iritsi da ({0}).
+Empréstimo non atopado ==> Ez da maileguarik aurkitu
+O título é obrigatorio. ==> Izenburua derrigorrezkoa da.
+O ano de publicación non é válido. ==> Argitalpen-urtea ez da baliozkoa.
+O número de rexistro é obrigatorio. ==> Erregistro-zenbakia derrigorrezkoa da.
+Non se pode dar de baixa un exemplar prestado. Rexistre antes a devolución. ==> Ezin zaio baja eman maileguan dagoen ale bati. Erregistratu lehenik itzulketa.
+Calquera campo ==> Edozein eremu
+Título ==> Izenburua
+Autor ==> Egilea
+Materia ==> Gaia
+Editorial ==> Argitaletxea
+Contén as palabras ==> Hitz hauek ditu
+Comeza por (lista alfabética) ==> Honela hasten da (zerrenda alfabetikoa)
+Frase exacta ==> Esaldi zehatza
+O número de lector é obrigatorio. ==> Irakurle-zenbakia derrigorrezkoa da.
+O nome é obrigatorio. ==> Izena derrigorrezkoa da.
+Non se pode dar de baixa un lector con empréstimos pendentes. ==> Ezin zaio baja eman mailegu zain dituen irakurle bati.
+Este lector ten empréstimos pendentes de devolver. ==> Irakurle honek itzultzeko maileguak ditu.
+Empréstimos en curso ==> Abian dauden maileguak
+Empréstimos fóra de prazo ==> Epez kanpoko maileguak
+Obras máis prestadas ==> Gehien mailegatutako lanak
+Lectores con máis empréstimos ==> Mailegu gehien dituzten irakurleak
+Empréstimos por curso ==> Maileguak ikasturteka
+Fondos por materia (CDU) ==> Funtsak gaiaren arabera (CDU)
+Resumo xeral ==> Laburpen orokorra
+Nº lector ==> Irakurle zk.
+Lector ==> Irakurlea
+Curso ==> Ikasturtea
+Rexistro ==> Erregistroa
+Prestado ==> Mailegatua
+Devolver antes de ==> Itzuli aurretik
+Data prevista ==> Aurreikusitako data
+Días de atraso ==> Atzerapen-egunak
+Lectores distintos ==> Irakurle desberdinak
+(sen curso) ==> (ikasturterik gabe)
+Clase CDU ==> CDU klasea
+(sen CDU) ==> (CDUrik gabe)
+Títulos ==> Izenburuak
+Exemplares ==> Aleak
+Obras xerais ==> Lan orokorrak
+Filosofía. Psicoloxía ==> Filosofia. Psikologia
+Relixión ==> Erlijioa
+Ciencias sociais ==> Gizarte-zientziak
+Ciencias puras ==> Zientzia hutsak
+Ciencias aplicadas ==> Zientzia aplikatuak
+Arte. Deportes ==> Artea. Kirolak
+Lingua. Literatura ==> Hizkuntza. Literatura
+Xeografía. Historia ==> Geografia. Historia
+Indicador ==> Adierazlea
+Valor ==> Balioa
+Títulos no catálogo ==> Izenburuak katalogoan
+Exemplares activos ==> Ale aktiboak
+Exemplares de baixa ==> Baja emandako aleak
+Lectores activos ==> Irakurle aktiboak
+Empréstimos no período ==> Maileguak aldian
+Lectores distintos no período ==> Irakurle desberdinak aldian
+Xa existe o usuario «{0}». ==> «{0}» erabiltzailea badago jada.
+Usuario non atopado ==> Ez da erabiltzailea aurkitu
+Debe quedar polo menos un administrador activo. ==> Gutxienez administratzaile aktibo batek egon behar du.
+O contrasinal actual non é correcto. ==> Uneko pasahitza ez da zuzena.
+O novo contrasinal debe ser distinto do actual. ==> Pasahitz berriak uneko pasahitzaren desberdina izan behar du.
+Non pode eliminar o seu propio usuario. ==> Ezin duzu zure erabiltzailea ezabatu.
+O nome de usuario debe ter entre 3 e 32 caracteres (letras sen acentos, números, punto, guión ou guión baixo). ==> Erabiltzaile-izenak 3 eta 32 karaktere artean izan behar ditu (azentu gabeko letrak, zenbakiak, puntua, marratxoa edo azpimarra).
+Non se puido abrir a base de datos: {0} ==> Ezin izan da datu-basea ireki: {0}
+Erro facendo a copia de seguridade ==> Errorea segurtasun-kopia egitean
+O ficheiro non é unha copia válida de Meiga ==> Fitxategia ez da Meigaren baliozko kopia bat
+Erro consultando a base de datos: {0} ==> Errorea datu-basea kontsultatzean: {0}
+Xa existe un exemplar con ese número de rexistro. ==> Badago jada erregistro-zenbaki hori duen ale bat.
+Xa existe un lector con ese número. ==> Badago jada zenbaki hori duen irakurle bat.
+Ese exemplar xa está prestado. ==> Ale hori maileguan dago jada.
+Non se pode eliminar: hai empréstimos rexistrados que dependen deste rexistro. ==> Ezin da ezabatu: erregistro honen menpe dauden maileguak daude.
+Erro na base de datos: {0} ==> Errorea datu-basean: {0}
+Gardar ==> Gorde
+Eliminar o exemplar {0}? ==> {0} alea ezabatu?
+{0} rexistros lidos. ==> {0} erregistro irakurri dira.
+{0} obras novas no catálogo. ==> {0} lan berri katalogoan.
+{0} obras xa existían (non se duplicaron). ==> {0} lan bazeuden jada (ez dira bikoiztu).
+{0} exemplares engadidos. ==> {0} ale gehitu dira.
+{0} exemplares con número de rexistro xerado automaticamente. ==> {0} ale, erregistro-zenbakia automatikoki sortuta.
+{0} exemplares omitidos porque o seu número de rexistro xa existía. ==> {0} ale baztertu dira, erregistro-zenbakia jada existitzen zelako.
+{0} erros: ==> {0} errore:
+O ficheiro está baleiro. ==> Fitxategia hutsik dago.
+O CSV debe ter unha columna «Título». Columnas atopadas: {0} ==> CSVak «Izenburua» zutabe bat izan behar du. Aurkitutako zutabeak: {0}
+Liña {0}: sen título ==> {0}. lerroa: izenbururik gabe
+Liña {0}: número de exemplares non válido («{1}») ==> {0}. lerroa: ale kopuruak ez du balio («{1}»)
+Liña {0} ==> {0}. lerroa
+Signatura ==> Signatura
+Localización ==> Kokapena
+Estado ==> Egoera
+Lugar ==> Lekua
+Ano ==> Urtea
+ISBN ==> ISBN
+CDU ==> CDU
+Materias ==> Gaiak
+Tipo ==> Mota
+Notas ==> Oharrak
+O ficheiro non é un MARCXML válido: {0} ==> Fitxategia ez da baliozko MARCXML bat: {0}
+Non se atopou ningún rexistro <record> no ficheiro. ==> Ez da <record> erregistrorik aurkitu fitxategian.
+De baixa ==> Baja emanda
+Dispoñible ==> Eskuragarri
+Libro ==> Liburua
+Revista ==> Aldizkaria
+Audiovisual ==> Ikus-entzunezkoa
+Material sonoro ==> Soinu-materiala
+Recurso electrónico ==> Baliabide elektronikoa
+Mapa ==> Mapa
+Outro ==> Bestelakoa
+Alumnado ==> Ikasleak
+Profesorado ==> Irakasleak
+Persoal non docente ==> Irakaskuntzaz kanpoko langileak
+Familia ==> Familia
+Adulto ==> Heldua
+Infantil ==> Haurra
+Xuvenil ==> Gaztea
+Persoal ==> Langilea
+Institución ==> Erakundea
+Consulta pública ==> Kontsulta publikoa
+Administración ==> Administrazioa
+Acceso total: configuración, copias de seguridade e usuarios ==> Sarbide osoa: konfigurazioa, segurtasun-kopiak eta erabiltzaileak
+Empréstimos, catálogo, lectores, consulta e listaxes ==> Maileguak, katalogoa, irakurleak, kontsulta eta zerrendak
+Só consulta do catálogo ==> Katalogoaren kontsulta soilik
+CSV – Excel / LibreOffice (*.csv) ==> CSV – Excel / LibreOffice (*.csv)
+MARCXML – MARC21, compatible con Koha (*.xml) ==> MARCXML – MARC21, Koharekin bateragarria (*.xml)
+Exportar catálogo ==> Esportatu katalogoa
+{0} rexistros bibliográficos exportados en MARCXML a:\n{1} ==> {0} erregistro bibliografiko esportatu dira MARCXML formatuan hona:\n{1}
+{0} filas (unha por exemplar) exportadas a:\n{1} ==> {0} errenkada (bat ale bakoitzeko) esportatu dira hona:\n{1}
+Non se puido gardar: {0} ==> Ezin izan da gorde: {0}
+Importar catálogo ==> Inportatu katalogoa
+CSV ou MARCXML ==> CSV edo MARCXML
+Importar «{0}» ({1})?\n\n• As obras que xa existen (mesmo ISBN, ou mesmo título e autor) non se duplican:\n   só se lles engaden os exemplares novos.\n• Os exemplares cun número de rexistro que xa existe omítense.\n• Se falta o número de rexistro, xérase automaticamente.\n• A importación faise enteira ou non se fai: se hai un erro grave non se garda nada.\n\nRecoméndase facer antes unha copia de seguridade (Utilidades). ==> «{0}» ({1}) inportatu?\n\n• Dagoeneko dauden lanak (ISBN bera, edo izenburu eta egile berak) ez dira bikoizten:\n   ale berriak bakarrik gehitzen zaizkie.\n• Dagoeneko existitzen den erregistro-zenbakia duten aleak baztertu egiten dira.\n• Erregistro-zenbakia falta bada, automatikoki sortzen da.\n• Inportazioa osorik egiten da edo ez da egiten: errore larririk badago, ez da ezer gordetzen.\n\nAurretik segurtasun-kopia bat egitea gomendatzen da (Utilitateak).
+Non se puido ler o ficheiro: {0} ==> Ezin izan da fitxategia irakurri: {0}
+Importación rematada ==> Inportazioa amaitu da
+Filtrar o catálogo (título, autor, materia, ISBN, CDU...) ==> Iragazi katalogoa (izenburua, egilea, gaia, ISBN, CDU...)
+Exempl. ==> Aleak
+Disp. ==> Esk.
+Non hai rexistros. Prema «Novo rexistro» para catalogar unha obra. ==> Ez dago erregistrorik. Sakatu «Erregistro berria» lan bat katalogatzeko.
+Seleccione un rexistro para ver os seus exemplares. ==> Hautatu erregistro bat bere aleak ikusteko.
+Novo rexistro ==> Erregistro berria
+Editar ==> Editatu
+Eliminar ==> Ezabatu
+Engadir exemplar ==> Gehitu alea
+Editar exemplar ==> Editatu alea
+Baixa / Alta ==> Baja / Alta
+Eliminar exemplar ==> Ezabatu alea
+Importar / Exportar ==> Inportatu / Esportatu
+Importar catálogo… ==> Inportatu katalogoa…
+Exportar catálogo… ==> Esportatu katalogoa…
+Imprimir ==> Inprimatu
+Fichas das obras seleccionadas… ==> Hautatutako lanen fitxak…
+Fichas de todas as obras da lista… ==> Zerrendako lan guztien fitxak…
+Listaxe do catálogo… ==> Katalogoaren zerrenda…
+Etiquetas dos exemplares seleccionados… ==> Hautatutako aleen etiketak…
+Etiquetas dos exemplares das obras seleccionadas… ==> Hautatutako lanen aleen etiketak…
+Etiquetas de todos os exemplares da lista… ==> Zerrendako ale guztien etiketak…
+{0} rexistros · {1} exemplares ==> {0} erregistro · {1} ale
+Seleccione polo menos unha obra. ==> Hautatu gutxienez lan bat.
+Fichas do catálogo ==> Katalogoko fitxak
+Filtro: «{0}» ==> Iragazkia: «{0}»
+Exemplares de «{0}» ==> «{0}» lanaren aleak
+Eliminar «{0}» e os seus {1} exemplares?\n\nSe algún exemplar ten empréstimos rexistrados non se poderá eliminar; nese caso dea os exemplares de baixa. ==> «{0}» eta bere {1} aleak ezabatu?\n\nAleren batek mailegu erregistraturik badu, ezin izango da ezabatu; kasu horretan, eman baja aleei.
+Contrasinal actual ==> Uneko pasahitza
+Novo contrasinal ==> Pasahitz berria
+Repita o novo ==> Errepikatu berria
+Mínimo {0} caracteres, con letras e números. ==> Gutxienez {0} karaktere, letrekin eta zenbakiekin.
+Os contrasinais novos non coinciden. ==> Pasahitz berriak ez datoz bat.
+Só fóra de prazo ==> Epez kanpokoak soilik
+Nº de lector ==> Irakurle-zenbakia
+Nº de rexistro ==> Erregistro-zenbakia
+Buscar… ==> Bilatu…
+Prestar ==> Mailegatu
+Lector: ==> Irakurlea:
+Exemplar: ==> Alea:
+Empréstimo ==> Mailegua
+Devolver ==> Itzuli
+Devolución ==> Itzulketa
+Filtrar por lector, curso, título ou rexistro ==> Iragazi irakurlearen, ikasturtearen, izenburuaren edo erregistroaren arabera
+Atraso (días) ==> Atzerapena (egunak)
+Renov. ==> Berr.
+Non hai empréstimos en curso. ==> Ez dago abian dagoen maileguarik.
+Renovar ==> Berritu
+Devolver seleccionado ==> Itzuli hautatutakoa
+Listaxe de empréstimos… ==> Maileguen zerrenda…
+Avisos de atraso (un por lector)… ==> Atzerapen-abisuak (bat irakurle bakoitzeko)…
+Filtrar por lector, título ou rexistro ==> Iragazi irakurlearen, izenburuaren edo erregistroaren arabera
+{0} empréstimos{1} ==> {0} mailegu{1}
+ · {0} fóra de prazo ==>  · {0} epez kanpo
+Lector non atopado ==> Ez da irakurlea aurkitu
+{0}{1} · {2}/{3} empréstimos{4}{5} ==> {0}{1} · {2}/{3} mailegu{4}{5}
+ · ⚠ {0} fóra de prazo ==>  · ⚠ {0} epez kanpo
+ · DE BAIXA ==>  · BAJA EMANDA
+Exemplar non atopado ==> Ez da alea aurkitu
+Indique o número de lector e o rexistro do exemplar. ==> Adierazi irakurle-zenbakia eta alearen erregistroa.
+{0}\n\nQuere prestar igualmente? ==> {0}\n\nHala ere mailegatu nahi duzu?
+✔ Prestado «{0}» a {1}. Devolver antes do {2}. ==> ✔ «{0}» mailegatu zaio {1}(r)i. Itzuli {2} baino lehen.
+ (con {0} días de atraso) ==>  ({0} eguneko atzerapenarekin)
+✔ Devolto «{0}» por {1}{2}. ==> ✔ «{0}» itzuli du {1}(e)k{2}.
+Non hai empréstimos fóra de prazo. ==> Ez dago epez kanpoko maileguarik.
+Nº {0} ==> Zk. {0}
+Ten os seguintes exemplares fóra de prazo. Por favor, devólvaos canto antes. ==> Ale hauek epez kanpo dituzu. Mesedez, itzul itzazu lehenbailehen.
+debía devolverse o {0} ({1} días de atraso) ==> {0}(e)an itzuli behar zen ({1} eguneko atzerapena)
+Avisos de atraso ==> Atzerapen-abisuak
+✔ Renovado «{0}» ata o {1}. ==> ✔ «{0}» berritu da {1} arte.
+Novo exemplar ==> Ale berria
+Nº de rexistro * ==> Erregistro-zenbakia *
+Novo rexistro bibliográfico ==> Erregistro bibliografiko berria
+Editar rexistro bibliográfico ==> Editatu erregistro bibliografikoa
+Catalogación dunha nova obra ==> Lan berri baten katalogazioa
+Título * ==> Izenburua *
+Apelidos, Nome ==> Abizenak, Izena
+Lugar de edición ==> Argitalpen-lekua
+p. ex. 821.134.4-3 ==> adib. 821.134.4-3
+separadas por comas ==> komaz bereizita
+Tipo de documento ==> Dokumentu mota
+Exemplares a crear ==> Sortu beharreko aleak
+Xérase a partir da CDU, autor e título ==> CDUtik, egiletik eta izenburutik sortzen da
+Suxestión: {0} ==> Iradokizuna: {0}
+O ano debe ser un número (p. ex. 2019). ==> Urteak zenbaki bat izan behar du (adib. 2019).
+Novo lector ==> Irakurle berria
+Editar lector ==> Editatu irakurlea
+Alta de lector ==> Irakurlearen alta
+Nº de lector * ==> Irakurle-zenbakia *
+Nome * ==> Izena *
+Apelidos ==> Abizenak
+Grupo ==> Taldea
+Correo electrónico ==> Helbide elektronikoa
+Teléfono ==> Telefonoa
+Lector de baixa ==> Baja emandako irakurlea
+Ver baixas ==> Ikusi bajak
+Historial de empréstimos ==> Maileguen historia
+Buscar por nome, apelidos, número ou curso ==> Bilatu izenaren, abizenen, zenbakiaren edo ikasturtearen arabera
+Nº ==> Zk.
+Nome ==> Izena
+Correo ==> Posta
+Empr. activos ==> Mailegu akt.
+Baixa ==> Baja
+Si ==> Bai
+Non hai lectores. Prema «Novo lector» ou importe un CSV. ==> Ez dago irakurlerik. Sakatu «Irakurle berria» edo inportatu CSV bat.
+Devolto ==> Itzulia
+Importar CSV… ==> Inportatu CSV…
+Cambiar curso… ==> Aldatu ikasturtea…
+Carnés… ==> Txartelak…
+Carnés dos lectores seleccionados (ou de todos os da lista se non hai ningún seleccionado) ==> Hautatutako irakurleen txartelak (edo zerrendako guztienak, bat ere hautatuta ez badago)
+Carnés dos lectores seleccionados… ==> Hautatutako irakurleen txartelak…
+Carnés de todos os lectores da lista… ==> Zerrendako irakurle guztien txartelak…
+Listaxe de lectores… ==> Irakurleen zerrenda…
+Historial do lector seleccionado… ==> Hautatutako irakurlearen historia…
+Buscar por nome, apelidos ou número ==> Bilatu izenaren, abizenen edo zenbakiaren arabera
+{0} lectores ==> {0} irakurle
+Apelidos e nome ==> Abizenak eta izena
+Seleccione un lector. ==> Hautatu irakurle bat.
+Pendente ==> Zain
+Historial de empréstimos de {0} ==> {0}(r)en maileguen historia
+Eliminar o lector {0}?\n\nSe ten historial de empréstimos non se poderá eliminar; nese caso márqueo como baixa. ==> {0} irakurlea ezabatu?\n\nMaileguen historia badu, ezin izango da ezabatu; kasu horretan, markatu baja gisa.
+Cambiar curso ==> Aldatu ikasturtea
+Cambia o curso de todos os lectores dun curso a outro.\nCursos existentes: {0} ==> Ikasturte bateko irakurle guztien ikasturtea beste batera aldatzen du.\nDauden ikasturteak: {0}
+Curso actual: ==> Uneko ikasturtea:
+Novo curso para os lectores de «{0}» ==> «{0}» ikasturteko irakurleentzako ikasturte berria
+Novo curso: ==> Ikasturte berria:
+{0} lectores actualizados. ==> {0} irakurle eguneratu dira.
+Importar lectores desde CSV ==> Inportatu irakurleak CSVtik
+O ficheiro está baleiro ou só ten cabeceira. ==> Fitxategia hutsik dago edo goiburua besterik ez du.
+O CSV debe ter polo menos unha columna «nome». Columnas atopadas: {0} ==> CSVak gutxienez «izena» zutabe bat izan behar du. Aurkitutako zutabeak: {0}
+Liña {0}: {1} ==> {0}. lerroa: {1}
+{0} lectores importados.{1} ==> {0} irakurle inportatu dira.{1}
+\n{0} filas con erros:{1} ==> \n{0} errenkada erroreekin:{1}
+Exportar CSV… ==> Esportatu CSV…
+Sen datos ==> Daturik ez
+Imprimir… ==> Inprimatu…
+Listaxe: ==> Zerrenda:
+Desde: ==> Noiztik:
+Ata: ==> Noiz arte:
+  (As datas aplícanse aos informes de actividade.) ==>   (Datak jarduera-txostenei aplikatzen zaizkie.)
+{0} filas ==> {0} errenkada
+Período: {0} – {1} ==> Aldia: {0} – {1}
+Exportar listaxe ==> Esportatu zerrenda
+Listaxe exportada a:\n{0} ==> Zerrenda hona esportatu da:\n{0}
+Iniciar sesión ==> Hasi saioa
+Usuario ==> Erabiltzailea
+Contrasinal ==> Pasahitza
+Entrar ==> Sartu
+Usuario ou contrasinal incorrectos. ==> Erabiltzailea edo pasahitza ez da zuzena.
+Consulta pública do catálogo (sen contrasinal) ==> Katalogoaren kontsulta publikoa (pasahitzik gabe)
+Demasiados intentos fallidos. Agarde {0} s. ==> Huts egindako saiakera gehiegi. Itxaron {0} s.
+Antes de comezar, cree a conta de administración. Con ela poderá crear despois as contas do resto do persoal. ==> Hasi aurretik, sortu administrazio-kontua. Horrekin, gainerako langileen kontuak sortu ahal izango dituzu gero.
+p. ex. Biblioteca do IES Rosalía de Castro ==> adib. Rosalía de Castro BHIko liburutegia
+Escolar (dentro dun centro educativo) ==> Eskolakoa (ikastetxe baten barruan)
+Pública ou doutro tipo ==> Publikoa edo beste motakoa
+O módulo escolar engade curso e grupo aos lectores, os tipos «Alumnado / Profesorado», o cambio de curso e a listaxe por curso. Pódese cambiar despois en Utilidades. ==> Eskola-moduluak ikasturtea eta taldea gehitzen dizkie irakurleei, «Ikasleak / Irakasleak» motak, ikasturte-aldaketa eta ikasturteko zerrenda. Gero alda daiteke Utilitateak atalean.
+p. ex. Biblioteca Municipal de Lalín ==> adib. Lalíngo Udal Liburutegia
+p. ex. Marta Varela ==> adib. Marta Varela
+Mínimo {0} caracteres, con letras e números ==> Gutxienez {0} karaktere, letrekin eta zenbakiekin
+Tipo de biblioteca ==> Liburutegi mota
+Nome da biblioteca ==> Liburutegiaren izena
+O seu nome ==> Zure izena
+Repita o contrasinal ==> Errepikatu pasahitza
+Crear e entrar ==> Sortu eta sartu
+Os contrasinais non coinciden. ==> Pasahitzak ez datoz bat.
+Termos de busca ==> Bilaketa-terminoak
+Buscar ==> Bilatu
+Limpar ==> Garbitu
+Dispoñibles ==> Eskuragarri
+{0} de {1} ==> {0} / {1}
+Introduza un termo e prema Buscar. ==> Idatzi termino bat eta sakatu Bilatu.
+Ficha da obra seleccionada… ==> Hautatutako lanaren fitxa…
+Fichas de todos os resultados… ==> Emaitza guztien fitxak…
+Listaxe de resultados… ==> Emaitzen zerrenda…
+Buscar en ==> Bilatu hemen:
+{0} resultados ==> {0} emaitza
+Non hai resultados para imprimir. ==> Ez dago inprimatzeko emaitzarik.
+Resultados da busca ==> Bilaketaren emaitzak
+Busca: «{0}» en {1} ==> Bilaketa: «{0}» ({1})
+Empr. ==> Mail.
+Seleccionar lector ==> Hautatu irakurlea
+Seleccionar exemplar dispoñible ==> Hautatu ale eskuragarri bat
+Buscar por título, autor ou rexistro ==> Bilatu izenburuaren, egilearen edo erregistroaren arabera
+Seleccionar ==> Hautatu
+Aviso ==> Abisua
+Información ==> Informazioa
+Produciuse un erro inesperado ==> Ustekabeko errore bat gertatu da
+Erro ==> Errorea
+Non ==> Ez
+Confirmar ==> Berretsi
+Cancelar ==> Utzi
+Pechar ==> Itxi
+Rol ==> Rola
+Permisos ==> Baimenak
+Activo ==> Aktiboa
+Último acceso ==> Azken sarbidea
+Novo usuario ==> Erabiltzaile berria
+Restablecer contrasinal ==> Berrezarri pasahitza
+As contas de «Consulta» só poden buscar no catálogo. Para un posto de consulta do alumnado tamén se pode usar a «Consulta pública» da pantalla de inicio, que non precisa contrasinal. ==> «Kontsulta» kontuek katalogoan bilatu besterik ezin dute egin. Ikasleentzako kontsulta-postu baterako, hasierako pantailako «Kontsulta publikoa» ere erabil daiteke, pasahitzik behar ez duena.
+Usuarios do programa ==> Programaren erabiltzaileak
+Nova conta de persoal ==> Langile-kontu berria
+Usuario * ==> Erabiltzailea *
+p. ex. mvarela ==> adib. mvarela
+Contrasinal inicial * ==> Hasierako pasahitza *
+Debe cambiar o contrasinal ao entrar ==> Pasahitza aldatu behar du sartzean
+Crear ==> Sortu
+Editar usuario ==> Editatu erabiltzailea
+Conta activa ==> Kontu aktiboa
+Non pode cambiar o rol nin desactivar a súa propia conta. ==> Ezin duzu zure rola aldatu ezta zure kontua desaktibatu ere.
+Novo contrasinal para {0}.\nTerá que cambialo a próxima vez que entre. ==> {0}(r)entzako pasahitz berria.\nHurrengo aldiz sartzean aldatu beharko du.
+Contrasinal restablecido. ==> Pasahitza berrezarri da.
+Eliminar a conta «{0}»?\n\nOs empréstimos que rexistrou consérvanse. Se prefire, pode desactivala en «Editar». ==> «{0}» kontua ezabatu?\n\nErregistratu zituen maileguak gorde egiten dira. Nahiago baduzu, desaktibatu egin dezakezu «Editatu» atalean.
+Módulo escolar (biblioteca dun centro educativo) ==> Eskola-modulua (ikastetxe bateko liburutegia)
+Días de empréstimo ==> Mailegu-egunak
+Máx. empréstimos por lector ==> Gehienezko maileguak irakurleko
+Máx. renovacións ==> Gehienezko berritzeak
+Activado: lectores con curso e grupo, tipos «Alumnado / Profesorado», cambio de curso e listaxe por curso.\nDesactivado: biblioteca pública ou doutro tipo. Os datos de curso e grupo xa gardados non se borran. ==> Aktibatuta: irakurleak ikasturtearekin eta taldearekin, «Ikasleak / Irakasleak» motak, ikasturte-aldaketa eta ikasturteko zerrenda.\nDesaktibatuta: liburutegi publikoa edo beste motakoa. Gordetako ikasturte- eta talde-datuak ez dira ezabatzen.
+Gardar configuración ==> Gorde konfigurazioa
+Configuración ==> Konfigurazioa
+Facer copia de seguridade… ==> Egin segurtasun-kopia…
+Restaurar copia… ==> Leheneratu kopia…
+Base de datos en uso: ==> Erabiltzen ari den datu-basea:
+Recoméndase facer unha copia periódica nun pendrive ou unidade de rede. ==> Aldizka kopia bat egitea gomendatzen da USB memoria batean edo sareko unitate batean.
+Copias de seguridade ==> Segurtasun-kopiak
+Formatos: CSV (Excel/LibreOffice, unha fila por exemplar) e MARCXML (MARC21, para intercambiar con outros programas de biblioteca como Koha). ==> Formatuak: CSV (Excel/LibreOffice, errenkada bat ale bakoitzeko) eta MARCXML (MARC21, Koha bezalako beste liburutegi-programa batzuekin trukatzeko).
+Importación e exportación do catálogo ==> Katalogoaren inportazioa eta esportazioa
+Configuración gardada. ==> Konfigurazioa gorde da.
+Gardar copia de seguridade ==> Gorde segurtasun-kopia
+Base de datos SQLite ==> SQLite datu-basea
+Copia gardada en:\n{0} ==> Kopia hemen gorde da:\n{0}
+Restaurar unha copia substituirá TODOS os datos actuais.\n(Gardarase unha copia dos datos actuais xunto á base de datos.)\n\nContinuar? ==> Kopia bat leheneratzeak uneko datu GUZTIAK ordeztuko ditu.\n(Uneko datuen kopia bat gordeko da datu-basearen ondoan.)\n\nJarraitu?
+Restaurar copia de seguridade ==> Leheneratu segurtasun-kopia
+Copia restaurada correctamente. ==> Kopia behar bezala leheneratu da.
+Seleccione polo menos un lector. ==> Hautatu gutxienez irakurle bat.
+Curso {0}/{1} ==> {0}/{1} ikasturtea
+Válido ata o 31/12/{0} ==> {0}/12/31 arte baliozkoa
+Carnés de lector ==> Irakurle-txartelak
+{0} carnés ==> {0} txartel
+Texto de validez ==> Baliozkotasun-testua
+Comezar na posición ==> Hasi posizio honetan
+Tamaño tarxeta de crédito (85,6 × 54 mm), 10 por folla A4. Imprima a escala real (100 %) e recorte polas liñas. ==> Kreditu-txartelaren tamaina (85,6 × 54 mm), 10 A4 orri bakoitzeko. Inprimatu benetako eskalan (% 100) eta moztu marren gainetik.
+Vista previa… ==> Aurrebista…
+CARNÉ DE LECTOR ==> IRAKURLE-TXARTELA
+Curso: {0} ==> Ikasturtea: {0}
+Non hai exemplares para imprimir. ==> Ez dago inprimatzeko alerik.
+Etiquetas de exemplares ==> Aleen etiketak
+{0} etiquetas ==> {0} etiketa
+Etiquetas de 63,5 × 38,1 mm (3 × 7 por folla A4). Para aproveitar unha folla xa empezada, indique a primeira etiqueta libre (contando de esquerda a dereita). ==> 63,5 × 38,1 mm-ko etiketak (3 × 7 A4 orri bakoitzeko). Hasitako orri bat aprobetxatzeko, adierazi lehen etiketa librea (ezkerretik eskuinera zenbatuta).
+Edición ==> Argitalpena
+Vista previa: {0} ==> Aurrebista: {0}
+Horizontal ==> Horizontala
+Vertical ==> Bertikala
+Non hai nada que imprimir. ==> Ez dago inprimatzeko ezer.
+{0} páxinas ==> {0} orrialde
+Orientación: ==> Orientazioa:
+Non hai ningunha impresora dispoñible.\nInstale unha impresora (ou unha impresora PDF) no sistema. ==> Ez dago inprimagailurik erabilgarri.\nInstalatu inprimagailu bat (edo PDF inprimagailu bat) sisteman.
+Non se puido imprimir: {0} ==> Ezin izan da inprimatu: {0}
+Páxina {0} de {1} ==> {0}/{1} orrialdea
+{0} rexistros ==> {0} erregistro

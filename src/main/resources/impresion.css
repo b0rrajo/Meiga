@@ -1,0 +1,8 @@
+/* Estilos para as páxinas impresas: fondo branco e texto negro, sen o tema da aplicación. */
+.root {
+    -fx-font-family: "System";
+    -fx-background-color: white;
+}
+.label {
+    -fx-text-fill: black;
+}

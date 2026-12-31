@@ -1,0 +1,159 @@
+/* Meiga – estilos
+   Paleta (a xogo coa icona da curuxa): verde azulado #2F5D62 · ouro #D6A249 · crema #F4F1EA */
+.root {
+    -fx-font-size: 13px;
+    -fx-base: #f3efe6;
+    -fx-background: #faf8f3;
+    -fx-accent: #2f5d62;
+    -fx-focus-color: #2f5d62;
+    -fx-faint-focus-color: #2f5d6222;
+    -meiga-anil: #23474b;
+    -meiga-violeta: #3f7a80;
+    -meiga-ouro: #e2b25c;
+    -meiga-crema: #f4f1ea;
+}
+
+/* ---------- iconas ---------- */
+.icona {
+    -fx-fill: -meiga-anil;
+}
+.button.primario .icona,
+.tab:selected .icona {
+    -fx-fill: -meiga-ouro;
+}
+.button:disabled .icona {
+    -fx-fill: #888;
+}
+
+/* ---------- menú e separadores ---------- */
+.menu-bar {
+    -fx-background-color: -meiga-anil;
+}
+.menu-bar > .container > .menu-button > .label {
+    -fx-text-fill: white;
+}
+.menu-bar > .container > .menu-button:hover,
+.menu-bar > .container > .menu-button:showing {
+    -fx-background-color: -meiga-violeta;
+}
+
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: #e9e3d4;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-padding: 4 10 4 10;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: -meiga-anil;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+/* ---------- botóns e textos ---------- */
+.button.primario {
+    -fx-base: -meiga-anil;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.seccion {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: -meiga-anil;
+}
+
+.axuda {
+    -fx-text-fill: #666;
+    -fx-font-size: 12px;
+}
+
+.resultado {
+    -fx-font-size: 14px;
+    -fx-text-fill: #1b6e3a;
+    -fx-font-weight: bold;
+}
+
+.titled-pane > .title {
+    -fx-font-weight: bold;
+}
+
+.barra-estado {
+    -fx-padding: 4 10 4 10;
+    -fx-background-color: #e9e3d4;
+    -fx-border-color: #d3cab5 transparent transparent transparent;
+}
+.barra-estado .label {
+    -fx-text-fill: #555;
+    -fx-font-size: 11px;
+}
+
+/* ---------- táboas ---------- */
+.table-row-cell.fila-vencida {
+    -fx-background-color: #f8d7d4;
+}
+.table-row-cell.fila-vencida:selected {
+    -fx-background-color: #c0392b;
+}
+.table-row-cell.fila-prestado {
+    -fx-background-color: #fbefcf;
+}
+.table-row-cell.fila-prestado:selected {
+    -fx-background-color: #b9770e;
+}
+.table-row-cell.fila-baixa .table-cell {
+    -fx-text-fill: #999;
+}
+.table-row-cell.fila-baixa:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+.ficha {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 13px;
+}
+
+/* ---------- pantalla de inicio de sesión ---------- */
+.login {
+    -fx-background-color: -meiga-crema;
+}
+.login-marca {
+    -fx-background-color: linear-gradient(to bottom, #34686e, #1f4246);
+}
+.marca-nome {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -meiga-ouro;
+}
+.marca-lema {
+    -fx-font-size: 15px;
+    -fx-text-fill: #dcebec;
+}
+.marca-biblioteca {
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+    -fx-text-alignment: center;
+}
+.login-caixa {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 28;
+    -fx-effect: dropshadow(gaussian, rgba(31, 66, 70, 0.18), 18, 0, 0, 4);
+}
+.login-titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -meiga-anil;
+}
+.login-erro {
+    -fx-text-fill: #c0392b;
+}
+.login .hyperlink {
+    -fx-text-fill: -meiga-violeta;
+}
+.login .hyperlink .icona {
+    -fx-fill: -meiga-violeta;
+}
+.login-idioma .icona {
+    -fx-fill: -meiga-ouro;
+}

@@ -1,0 +1,9 @@
+# Finais de liña correctos en cada sistema, aínda que se edite noutro
+*.sh       text eol=lf
+mvnw       text eol=lf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+*.iss      text eol=crlf
+*.png      binary
+*.ico      binary
+*.icns     binary
