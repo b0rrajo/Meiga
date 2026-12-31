@@ -107,3 +107,6 @@ As táboas son `fondos`, `exemplares`, `lectores`, `emprestimos`, `usuarios` e
 datos antigas actualízanse soas. Os tipos de documento e de lector gárdanse en
 galego, para que a base de datos sexa a mesma en todos os idiomas, e tradúcense
 ao amosalos.
+
+## Licencia de uso
+Meiga distribuese a través da seguinte [licencia](https://github.com/b0rrajo/Meiga/blob/master/LICENSE.md), **o propietario do repositorio RESERVASE CALQUERA DEREITO de engadir, suprimir, modificar ou cambiar na súa totalidade a licencia exposta neste repositorio, ditos cambios teran efecto nas versións posteriores do programa A EXCEPCIÓN DE AQUELES CASOS ONDE SE INDIQUE O CONTRARIO**
